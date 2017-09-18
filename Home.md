@@ -6,7 +6,7 @@ This mod adds several food items.
 
 # Finding Food Items
 
-Currently most of the new food items will be spawned while search various locations, that should contain food items, e.g. kitchen cupboards, fridges, back packs.
+Currently most of the new food items will be spawned while searching various locations, that should contain food items, e.g. kitchen cupboards, fridges, back packs.
 
 I have added one likely spawn for Cornflakes in the Farmstead.<br/>
 More will come later.
