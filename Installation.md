@@ -29,7 +29,7 @@ This mod uses other infrastructure mods for proper integration. These need to be
 - ModComponent, [version 1.0.5](https://github.com/WulfMarius/ModComponent/releases/tag/1.0.5) (both DLLs!)
 
 ### DeveloperConsole
-If you want / need to spawn fod items manually, you will also want [DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console), but this is not a strict requirement.
+If you want / need to spawn food items manually, you will also want [DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console), but this is not a strict requirement.
 
 # Installation
 
