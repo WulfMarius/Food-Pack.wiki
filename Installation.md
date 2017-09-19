@@ -40,3 +40,6 @@ If you want / need to spawn food items manually, you will also want [DeveloperCo
 When done, your "mods" folder should contain this
 
 ![files](https://raw.githubusercontent.com/WulfMarius/Food-Pack/master/Images/files.jpg)
+
+> ### Note:
+> If you need more help finding the right files and folders to copy them to, try this [tutorial](https://github.com/WulfMarius/ModComponent/wiki/Installing-a-Mod).
