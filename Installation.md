@@ -7,11 +7,11 @@ This mod consists of
 
 All of these are required!
 
-### Note:
-`For this mod I'm trying a new way of packaging things, hoping this will make installing it easier:
-All files are provided as one zip file ("FoodPack-[version].zip"), containing the right files in the right structure. That zip only needs to be extracted into the "mods" folder.`
-
-`I'm also providing a zip with all the dependencies ("FoodPack-with-dependencies-[version].zip"). This file contains everything from the zip file above, plus all of the mods FoodPack depends on in the correct version.`
+> ### Note:
+> For this mod I'm trying a new way of packaging things, hoping this will make installing it easier:
+All files are provided as one zip file ("FoodPack-[version].zip"), containing the right files in the right structure. That zip only needs to be extracted into the "mods" folder.
+> 
+> I'm also providing a zip with all the dependencies ("FoodPack-with-dependencies-[version].zip"). This file contains everything from the zip file above, plus all of the mods FoodPack depends on in the correct version.
 
 The current version of both zip files can always be found under [Releases](https://github.com/WulfMarius/Food-Pack/releases/latest)
 
@@ -21,8 +21,8 @@ Using this mod requires the [ModLoader](https://github.com/zeobviouslyfakeacc/Mo
 
 # Prerequisites
 
-### Note:
-`If you are installing "FoodPack-with-dependencies" you don't need to install these prerequistes and can skip this step.`
+> ### Note:
+> If you are installing "FoodPack-with-dependencies" you don't need to install these prerequistes and can skip this step.
 
 This mod uses other infrastructure mods for proper integration. These need to be installed as well.
 - AssetLoader, [version 1.0.2](https://github.com/WulfMarius/AssetLoader/releases/tag/1.0.2)
