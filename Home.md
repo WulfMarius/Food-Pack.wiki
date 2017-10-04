@@ -15,10 +15,15 @@ Over time I'll probably keep adding more spawns.
 Using the [DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console) food items can be spawned directly in your inventory.
 
 The corresponding commands are
-* `add beerbottle`
-* `add cornflakes`
 * `add auroraenergydrink`
+* `add beerbottle`
+* `add cannedmangos`
+* `add cannedpears`
+* `add cannedpineapple` 
+* `add cornflakes`
 * `add catfood`
+* `add riceraw`
+* `add ricecooked`
 * `add whiskyflask`
 
 # Using Food Items
