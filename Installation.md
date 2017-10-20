@@ -1,7 +1,6 @@
 # Contents
 
 This mod consists of 
-- one DLL ("FoodPack.dll") implementing the game logic
 - one Unity AssetBundle ("food-pack.unity3d") containing the models and other graphical assets.
 - one Wwise SoundBank ("food-pack.bnk") containing the audio assets.
 
@@ -25,8 +24,8 @@ Install it according to its instructions before installing this mod.
 > If you are installing "FoodPack-with-dependencies" you don't need to install these prerequistes and can skip this step.
 
 This mod uses other infrastructure mods for proper integration. These need to be installed as well.
-- AssetLoader, [version 1.0.2](https://github.com/WulfMarius/AssetLoader/releases/tag/1.0.2)
-- ModComponent, [version 1.1.0](https://github.com/WulfMarius/ModComponent/releases/tag/1.1.0)
+- AssetLoader, [version 1.0.3](https://github.com/WulfMarius/AssetLoader/releases/tag/1.0.3)
+- ModComponent, [version 1.2.1](https://github.com/WulfMarius/ModComponent/releases/tag/1.2.1)
 
 ### DeveloperConsole
 If you want / need to spawn food items manually, you will also want [DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console), but this is not a strict requirement.
@@ -39,7 +38,16 @@ If you want / need to spawn food items manually, you will also want [DeveloperCo
 
 When done, your "mods" folder should contain this
 
-![files](https://raw.githubusercontent.com/WulfMarius/Food-Pack/master/Images/files.jpg)
+    MODS
+    |   AssetLoader.dll
+    |   ModComponentAPI.dll
+    |   ModComponentMapper.dll
+    |   
+    \---auto-mapped
+        \---Food-Pack
+                food-pack.bnk
+                food-pack.unity3d
+
 
 > ### Note:
 > If you need more help finding the right files and folders to copy them to, try this [tutorial](https://github.com/WulfMarius/ModComponent/wiki/Installing-a-Mod).
