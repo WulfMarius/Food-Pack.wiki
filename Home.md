@@ -17,13 +17,18 @@ Using the [DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Consol
 The corresponding commands are
 * `add auroraenergydrink`
 * `add beerbottle`
+* `add cannedchili`
 * `add cannedmangos`
 * `add cannedpears`
-* `add cannedpineapple` 
-* `add cornflakes`
+* `add cannedpineapples` 
+* `add cannedspaghetti`
+* `add cannedstew`
 * `add catfood`
-* `add riceraw`
+* `add cornflakes`
+* `add honeyjar`
 * `add ricecooked`
+* `add riceraw`
+* `add spam`
 * `add whiskyflask`
 
 # Using Food Items
